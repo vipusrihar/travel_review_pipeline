@@ -218,3 +218,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+lake/
+output/
+.venv/
+__pycache__/
+*.parquet.crc
