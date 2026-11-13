@@ -221,8 +221,6 @@ __marimo__/
 
 
 
-lake/
-output/
 .venv/
 __pycache__/
 *.parquet.crc
